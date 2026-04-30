@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhriddinov Diyorbek | LinkHub</title>
+    <meta name="description" content="Muhriddinov Diyorbek - Dasturchi va ijodkor. Barcha ijtimoiy tarmoqlar bitta sahifada.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Particle canvas -->
+    <canvas id="particles"></canvas>
+
+    <!-- Animated background orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+
+    <!-- Glitch scan line -->
+    <div class="scan-line"></div>
+
+    <div class="container" id="main-container">
+
+        <!-- Holographic border effect -->
+        <div class="holo-border"></div>
+
+        <!-- Profile Header -->
+        <header class="profile-header">
+            <div class="avatar-wrapper">
+                <div class="avatar-glow"></div>
+                <div class="avatar-ring ring-1"></div>
+                <div class="avatar-ring ring-2"></div>
+                <div class="avatar-container">
+                    <img src="./avatar.png" alt="Muhriddinov Diyorbek" class="profile-pic" id="profile-pic">
+                    <div class="avatar-overlay"></div>
+                </div>
+                <div class="status-dot">
+                    <span class="status-pulse"></span>
+                </div>
+            </div>
+
+            <div class="profile-info">
+                <h1 class="profile-name">
+                    <span class="name-text" data-text="Muhriddinov Diyorbek">Muhriddinov Diyorbek</span>
+                </h1>
+                <div class="badge-row">
+                    <span class="badge">🚀 Dasturchi</span>
+                    <span class="badge">🎮 Gamer</span>
+                </div>
+                <p class="profile-bio">Raqamli dunyoni kodni yordamida o'zgartiraman ⚡<br>Ijodkor • Dasturchi • Zafar izlovchi</p>
+            </div>
+        </header>
+
+        <!-- Stats Row -->
+        <div class="stats-row">
+            <div class="stat-item">
+                <span class="stat-number" data-target="24">0</span>
+                <span class="stat-label">Loyiha</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="500">0</span>
+                <span class="stat-label">Obunachilar</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="3">0</span>
+                <span class="stat-label">Yil tajriba</span>
+            </div>
+        </div>
+
+        <!-- Links -->
+        <main class="links-container">
+
+            <!-- Instagram -->
+            <a href="https://instagram.com/muxriddinov_01" target="_blank" rel="noopener noreferrer" class="link-btn instagram" id="btn-instagram">
+                <div class="btn-bg"></div>
+                <div class="btn-shimmer"></div>
+                <div class="btn-content">
+                    <div class="btn-icon-wrap instagram-icon-wrap">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="btn-text">
+                        <span class="btn-label">Instagram</span>
+                        <span class="btn-username">@muxriddinov_01</span>
+                    </div>
+                </div>
+                <div class="btn-right">
+                    <span class="btn-tag">Kuzating</span>
+                    <i class="fas fa-arrow-right btn-arrow"></i>
+                </div>
+            </a>
+
+            <!-- Telegram -->
+            <a href="https://t.me/Alligator_0623" target="_blank" rel="noopener noreferrer" class="link-btn telegram" id="btn-telegram">
+                <div class="btn-bg"></div>
+                <div class="btn-shimmer"></div>
+                <div class="btn-content">
+                    <div class="btn-icon-wrap telegram-icon-wrap">
+                        <i class="fab fa-telegram-plane"></i>
+                    </div>
+                    <div class="btn-text">
+                        <span class="btn-label">Telegram</span>
+                        <span class="btn-username">@Alligator_0623</span>
+                    </div>
+                </div>
+                <div class="btn-right">
+                    <span class="btn-tag">Yozing</span>
+                    <i class="fas fa-arrow-right btn-arrow"></i>
+                </div>
+            </a>
+
+            <!-- Email / Google -->
+            <a href="mailto:muhriddinovdiyorbek07@gmail.com" class="link-btn gmail" id="btn-gmail">
+                <div class="btn-bg"></div>
+                <div class="btn-shimmer"></div>
+                <div class="btn-content">
+                    <div class="btn-icon-wrap gmail-icon-wrap">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="btn-text">
+                        <span class="btn-label">Gmail</span>
+                        <span class="btn-username">muhriddinovdiyorbek07</span>
+                    </div>
+                </div>
+                <div class="btn-right">
+                    <span class="btn-tag">Xat yozing</span>
+                    <i class="fas fa-arrow-right btn-arrow"></i>
+                </div>
+            </a>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="profile-footer">
+            <p class="footer-text">⚡ Muhriddinov Diyorbek bilan bog'laning</p>
+            <div class="footer-dots">
+                <span></span><span></span><span></span>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
